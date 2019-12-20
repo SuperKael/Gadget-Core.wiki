@@ -1,0 +1,1 @@
+This is the GitHub wiki for Gadget Core. It is far from complete, but over time I will add more information to it, especially to do with Gadget Core features that are complicated to use or understand.
