@@ -1,6 +1,6 @@
 There are many reasons why you may wish to create a Roguelands Unity Project. Perhaps you wish to create AssetBundles, or maybe you just want to look at how the Unity assets and scenes are constructed. Either way, this page will explain how to create one.
 
-Required Tools/Programs: Windows OS, [Unity 2017.3.0](https://unity3d.com/get-unity/download/archive), and [uTinyRipper](https://sourceforge.net/projects/utinyripper/). Optionally, if you want to add code-completeness to the project, you also need: [dnSpy](https://github.com/0xd4d/dnSpy/releases) and [Visual Studio 2017](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15) (Minimum) or [2019](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=16) or more (Recommended)
+Required Tools/Programs: Windows OS, [Unity 2017.3.0](https://unity3d.com/get-unity/download/archive), and [uTinyRipper](https://sourceforge.net/projects/utinyripper/). Optionally, if you want to add code-completeness to the project, you also need: [dnSpy](https://github.com/0xd4d/dnSpy/releases) and [Visual Studio 2019](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=16) or higher (Recommended) or [2017](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&rel=15) (Minimum)
 
 1. First, open uTinyRipper. You will be presented with a window with the text "Drag & Drop files/folders here".
 2. Open the 'Roguelands' folder, the one containing 'Roguelands_Data'.
