@@ -10,6 +10,6 @@ Requirements/Prequesites: A Roguelands Unity Project as created in the guide "Cr
 Alright, so now your Asset Bundle(s) have been created - now you just need to actually be able to load them into the game.
 
 5. Place the Asset Bundle(s) inside of the Assets/ModName/ folder inside your mod - just like you would textures or audio clips.
-6. To load these into the game, call `GadgetCoreAPI.LoadAssetBundle(string file, [bool shared = false])`. Pass the name of your AssetBundle file to this method, and it will return an AssetBundle reference. To load assets from the AssetBundle, use `AssetBundle.LoadAsset`. Note that this uses essentially the same syntax as Resources.Load, although it requires fully-qualified asset paths. So, if you have an asset in the AssetBundle at the path 'Assets/Resources/e/customenemy', then you have to pass "Resources/e/customenemy" to `AssetBundle.LoadAsset`.
+6. To load these into the game, call `GadgetCoreAPI.LoadAssetBundle(string file)`. Pass the name of your AssetBundle file to this method, and it will return an AssetBundle reference. To load assets from the AssetBundle, use `AssetBundle.LoadAsset`. Note that this uses essentially the same syntax as Resources.Load, although it requires fully-qualified asset paths. So, if you have an asset in the AssetBundle at the path 'Assets/Resources/e/customenemy', then you have to pass "Resources/e/customenemy" to `AssetBundle.LoadAsset`.
 
 And you're done! Now you can create and load AssetBundles in your mod!
