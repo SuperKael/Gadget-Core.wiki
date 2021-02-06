@@ -1,1 +1,1 @@
-This is the GitHub wiki for Gadget Core. It is far from complete, but over time I will add more information to it, especially to do with Gadget Core features that are complicated to use or understand.
+This is the GitHub wiki for GadgetCore. The primary purpose of this Wiki is to help people get started with GadgetCore mod development, as well as to provide explanations for how utilize some of GadgetCore's more complex features. This wiki is still heavily unfinished, so keep that in mind.
